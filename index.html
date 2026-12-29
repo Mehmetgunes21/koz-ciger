@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Köz Ciğer | Közden sofraya</title>
+<link rel="icon" href="logo.svg">
+<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Karla:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--kor:#7a1620;--komur:#1d1917;--kagit:#f3e6cf;--alev:#f29a2e}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font:17px/1.6 Karla,sans-serif;background:var(--kagit);color:var(--komur)}
+h1,h2,.marka{font-family:'Alfa Slab One',serif;font-weight:400;line-height:1.15}
+nav,header,section,footer{padding:20px max(20px,calc(50% - 450px))}
+nav{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;background:var(--komur)}
+nav a{color:var(--kagit);text-decoration:none;margin-right:16px}
+.marka{display:flex;align-items:center;gap:10px;font-size:22px}
+header{background:linear-gradient(#0008,#0008),url(kapak.jpg) center/cover var(--kor);color:var(--kagit);padding-top:80px;padding-bottom:80px}
+h1{font-size:clamp(44px,9vw,92px)}
+h2{font-size:34px;margin-bottom:16px;color:var(--kor)}
+section{padding-top:56px;padding-bottom:56px}
+.btn{display:inline-block;background:var(--alev);color:var(--komur);border:0;padding:14px 24px;font:700 17px Karla,sans-serif;text-decoration:none;cursor:pointer;margin-top:24px}
+#menu ul{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:28px}
+#menu img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block;margin-bottom:10px}
+#menu li{display:flex;flex-direction:column}#menu p{flex:1;margin:6px 0}#menu b{color:var(--kor);font-size:20px}
+ul{padding:0;list-style:none}
+form{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+input,textarea,select{display:block;width:100%;padding:12px;font:inherit;border:2px solid var(--komur);background:#fff;color:#000}
+.genis{grid-column:1/-1}
+footer{background:var(--komur);color:var(--kagit)}
+header{min-height:75vh;display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
+.hikaye{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:40px;font-size:19px}
+.hikaye p{margin-bottom:14px}
+.bilgi li{border-left:5px solid var(--alev);padding:8px 16px;margin-bottom:18px}
+.bilgi b{display:block;font:36px 'Alfa Slab One',serif;color:var(--kor)}
+#icecek{background:var(--komur);color:var(--kagit)}#icecek h2{color:var(--alev)}
+.icecek{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));column-gap:40px}
+.icecek li{display:flex;justify-content:space-between;border-bottom:1px dotted var(--kagit);padding:10px 0}
+#liste li{border-bottom:1px solid var(--kor);padding:12px 0;overflow-wrap:anywhere}#yorumForm{margin-top:28px}#ortalama{font-weight:700}
+</style>
+</head>
+<body>
+<nav><span class="marka" style="color:var(--kagit)"><img src="logo.svg" alt="" width="48">Köz Ciğer</span>
+<div><a href="#hikaye">Hakkımızda</a><a href="#menu">Menü</a><a href="#icecek">İçecekler</a><a href="#yorumlar">Yorumlar</a><a href="#rezervasyon">Rezervasyon</a></div></nav>
+<header><h1>Közden sofraya</h1><p>Günlük taze kuzu ciğeri, meşe kömürü ve bol yeşillik.</p><a class="btn" href="#rezervasyon">Masa ayırt</a></header>
+<section id="hikaye"><h2>1998’den beri aynı ocak</h2>
+<div class="hikaye"><div><p>Köz Ciğer 1998 yılında dört masalı küçük bir dükkânda kuruldu. Ustamızın tek kuralı vardı: ciğer günlük alınır, akşama kalan ertesi güne bırakılmaz.</p>
+<p>Ciğeri her sabah elde ayıklıyor, küçük küçük doğrayıp şişe diziyor ve sipariş gelince meşe kömürünün üstüne koyuyoruz. Lavaşımız sıcak, yeşilliğimiz bol, sofradaki ezme o gün yapılmış olur.</p>
+<p>Dükkân büyüdü ama ocak başındaki sohbet aynı kaldı. Sabah kahvaltısında ciğer sevenleri de akşam ailece gelenleri de aynı özenle ağırlıyoruz.</p></div>
+<ul class="bilgi"><li><b>1998</b>Kuruluş yılı</li><li><b>Günlük</b>Taze kuzu ciğeri</li><li><b>Meşe</b>Kömür ateşi</li></ul></div></section>
+<section id="menu"><h2>Menü</h2><ul><li><img src="cigersis.jpg" alt="Ciğer şiş porsiyon (5 şiş)" loading="lazy" onerror="this.hidden=true"><h3>Ciğer şiş porsiyon (5 şiş)</h3><p>Kuzu ciğeri, kuyruk yağı, pul biber, kimyon. Yanında lavaş, sumaklı soğan ve közlenmiş biber.</p><b>380 ₺</b></li><li><img src="yureksis.jpg" alt="Yürek şiş porsiyon" loading="lazy" onerror="this.hidden=true"><h3>Yürek şiş porsiyon</h3><p>Kuzu yüreği, tuz, pul biber. Yanında lavaş ve yeşillik.</p><b>360 ₺</b></li><li><img src="durum.jpg" alt="Ciğer dürüm" loading="lazy" onerror="this.hidden=true"><h3>Ciğer dürüm</h3><p>Lavaş içinde ciğer, soğan, maydanoz, domates ve kimyon.</p><b>220 ₺</b></li><li><img src="ezme.jpg" alt="Acılı ezme" loading="lazy" onerror="this.hidden=true"><h3>Acılı ezme</h3><p>Domates, biber, soğan, sarımsak, maydanoz, nar ekşisi, zeytinyağı.</p><b>90 ₺</b></li><li><img src="kunefe.jpg" alt="Künefe" loading="lazy" onerror="this.hidden=true"><h3>Künefe</h3><p>Tel kadayıf, tuzsuz peynir, tereyağı, şerbet, Antep fıstığı.</p><b>190 ₺</b></li></ul></section>
+<section id="icecek"><h2>İçecekler</h2><ul class="icecek"><li>Açık ayran<b>50 ₺</b></li><li>Şalgam (acılı / acısız)<b>60 ₺</b></li><li>Kola<b>70 ₺</b></li><li>Gazoz<b>60 ₺</b></li><li>Limonata<b>80 ₺</b></li><li>Maden suyu<b>40 ₺</b></li><li>Su<b>20 ₺</b></li><li>Demli çay<b>25 ₺</b></li></ul></section>
+<section id="yorumlar"><h2>Misafir yorumları</h2><p id="ortalama"></p><ul id="liste"></ul>
+<form id="yorumForm">
+<label>Adın<input name="ad" required minlength="2" maxlength="40"></label>
+<label>Puanın<select name="puan" required><option value="">Puan seç</option><option value="5">★★★★★ 5/5</option><option value="4">★★★★☆ 4/5</option><option value="3">★★★☆☆ 3/5</option><option value="2">★★☆☆☆ 2/5</option><option value="1">★☆☆☆☆ 1/5</option></select></label>
+<label class="genis">Yorumun<textarea name="yorum" required minlength="3" maxlength="300"></textarea></label>
+<div class="genis"><button class="btn">Yorumu gönder</button><p id="yorumDurum" role="status"></p></div>
+</form></section>
+<section id="rezervasyon"><h2>Masa rezervasyonu</h2>
+<form id="form">
+<label>Ad soyad<input name="ad" required minlength="2" maxlength="60"></label>
+<label>Telefon<input name="telefon" type="tel" inputmode="numeric" required maxlength="11" pattern="[0-9]{10,11}" title="10 veya 11 rakam yaz" placeholder="05XXXXXXXXX" oninput="this.value=this.value.replace(/[^0-9]/g,'')"></label>
+<label>Tarih<input name="tarih" type="date" required></label>
+<label>Saat<select name="saat" required><option value="">Saat seç</option><option value="11:00">11.00</option><option value="11:30">11.30</option><option value="12:00">12.00</option><option value="12:30">12.30</option><option value="13:00">13.00</option><option value="13:30">13.30</option><option value="14:00">14.00</option><option value="14:30">14.30</option><option value="15:00">15.00</option><option value="15:30">15.30</option><option value="16:00">16.00</option><option value="16:30">16.30</option><option value="17:00">17.00</option><option value="17:30">17.30</option><option value="18:00">18.00</option><option value="18:30">18.30</option><option value="19:00">19.00</option><option value="19:30">19.30</option><option value="20:00">20.00</option><option value="20:30">20.30</option><option value="21:00">21.00</option><option value="21:30">21.30</option><option value="22:00">22.00</option><option value="22:30">22.30</option></select></label>
+<label>Kişi sayısı<input name="kisi" type="number" min="1" max="20" value="2" required></label>
+<label class="genis">Not<textarea name="aciklama" maxlength="300"></textarea></label>
+<div class="genis"><button class="btn">Rezervasyon gönder</button><p id="durum" role="status"></p></div>
+</form></section>
+<footer><p class="marka">Köz Ciğer</p><p>Örnek Mahallesi, Ocakbaşı Sokak No: 12<br>Her gün 11.00 - 23.00<br>Bu site bir okul projesidir.</p></footer>
+<script>
+// Supabase bilgilerini buraya yapıştır
+const URL_ = "https://dtzaumgkhtiasetlpcfs.supabase.co";
+const KEY = "sb_publishable_xHbOBBi9jSpritp8UwBQDA_Tmp9JrCx";
+
+const form = document.getElementById("form"), durum = document.getElementById("durum");
+const simdi = new Date();
+form.tarih.min = new Date(simdi - simdi.getTimezoneOffset()*60000).toISOString().slice(0,10);
+form.onsubmit = async e => {
+  e.preventDefault();
+  const btn = form.querySelector("button");
+  btn.disabled = true; durum.textContent = "Gönderiliyor...";
+  try {
+    const headers = {apikey: KEY, "Content-Type": "application/json", Prefer: "return=minimal"};
+    if (KEY.startsWith("eyJ")) headers.Authorization = "Bearer " + KEY;
+    const r = await fetch(URL_.replace(/\/$/,"") + "/rest/v1/rezervasyonlar", {method:"POST", headers, body: JSON.stringify(Object.fromEntries(new FormData(form)))});
+    if (!r.ok) throw new Error(await r.text());
+    form.reset(); durum.textContent = "Rezervasyonun alındı.";
+  } catch (err) {
+    console.error(err);
+    durum.textContent = "Rezervasyon gönderilemedi. Lütfen tekrar dene.";
+  }
+  btn.disabled = false;
+};
+</script>
+<script>
+(async () => {
+  const api = URL_ + "/rest/v1/yorumlar", h = {apikey: KEY};
+  const f = document.getElementById("yorumForm"), d = document.getElementById("yorumDurum");
+  const liste = document.getElementById("liste"), ort = document.getElementById("ortalama");
+  f.onsubmit = async e => {
+    e.preventDefault();
+    const b = f.querySelector("button"); b.disabled = true;
+    try {
+      const r = await fetch(api, {method:"POST", headers:{...h, "Content-Type":"application/json", Prefer:"return=minimal"}, body: JSON.stringify(Object.fromEntries(new FormData(f)))});
+      if (!r.ok) throw new Error(await r.text());
+      f.reset(); await yukle(); d.textContent = "Yorumun yayınlandı.";
+    } catch (err) { console.error(err); d.textContent = String(err).includes("kufur") ? "Yorumunda uygunsuz kelime var. Lütfen düzeltip tekrar gönder." : "Yorum gönderilemedi. Lütfen tekrar dene."; }
+    b.disabled = false;
+  };
+  async function yukle() {
+  try {
+    const r = await fetch(api + "?select=ad,puan,yorum&order=olusturma.desc", {headers:h});
+    if (!r.ok) throw new Error(await r.text());
+    const v = await r.json();
+    ort.textContent = v.length ? "Ortalama " + (v.reduce((t,y) => t+y.puan, 0)/v.length).toFixed(1).replace(".", ",") + " / 5 (" + v.length + " yorum)" : "Henüz yorum yok. İlk yorumu sen yaz.";
+    liste.replaceChildren();
+    for (const y of v.slice(0,6)) {
+      const li = document.createElement("li");
+      li.textContent = "★".repeat(y.puan) + "☆".repeat(5-y.puan) + "  " + y.ad + ": " + y.yorum;
+      liste.append(li);
+    }
+  } catch (err) { console.error(err); ort.textContent = "Yorumlar yüklenemedi."; }
+  }
+  yukle();
+})();
+</script>
+</body>
+</html>
