@@ -37,6 +37,13 @@ header{min-height:75vh;display:flex;flex-direction:column;justify-content:center
 .icecek{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));column-gap:40px}
 .icecek li{display:flex;justify-content:space-between;border-bottom:1px dotted var(--kagit);padding:10px 0}
 #liste li{border-bottom:1px solid var(--kor);padding:12px 0;overflow-wrap:anywhere}#yorumForm{margin-top:28px}#ortalama{font-weight:700}
+@media (prefers-reduced-motion:no-preference){
+header>*{animation:gel .9s ease both}header p{animation-delay:.25s}header .btn{animation-delay:.5s}
+@keyframes gel{from{opacity:0;transform:translateY(30px)}}
+.btn{transition:transform .2s}.btn:hover{transform:scale(1.06)}
+#menu li img{transition:transform .35s}#menu li:hover img{transform:scale(1.04)}
+.gizli{opacity:0;transform:translateY(30px)}section{transition:opacity .7s,transform .7s}
+}
 </style>
 </head>
 <body>
@@ -124,6 +131,12 @@ form.onsubmit = async e => {
   }
   yukle();
 })();
+</script>
+<script>
+if ("IntersectionObserver" in window) {
+  const g = new IntersectionObserver(list => list.forEach(x => { if (x.isIntersecting) { x.target.classList.remove("gizli"); g.unobserve(x.target); } }));
+  document.querySelectorAll("section").forEach(b => { b.classList.add("gizli"); g.observe(b); });
+}
 </script>
 </body>
 </html>
