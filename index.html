@@ -45,6 +45,23 @@ header>*{animation:gel .9s ease both}header p{animation-delay:.25s}header .btn{a
 .gizli{opacity:0;transform:translateY(30px)}section{transition:opacity .7s,transform .7s}
 }
 </style>
+<style>
+#durum{display:inline-block;margin:0;padding:6px 14px;border-radius:20px;font-weight:700;color:#fff;position:fixed;left:16px;bottom:16px;z-index:50}
+#durum.acik{background:#1e7e34}#durum.kapali{background:#a71d2a}
+#wp{position:fixed;right:16px;bottom:16px;z-index:50;background:#25d366;color:#08310f;padding:12px 18px;border-radius:30px;font-weight:700;text-decoration:none;box-shadow:0 4px 12px #0005}
+#gunun p{margin:8px 0}#gunun b{font-size:24px}
+</style>
+<style>
+#baslangic ul{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:28px}
+#baslangic img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block;margin-bottom:10px}#baslangic img[hidden]{display:none}
+#baslangic li{display:flex;flex-direction:column}#baslangic h3{margin:0 0 6px}#baslangic b{color:var(--kor);font-size:20px}
+</style>
+<style>
+#salatalar ul{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:28px}
+#salatalar img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block;margin-bottom:10px}#salatalar img[hidden]{display:none}
+#salatalar li{display:flex;flex-direction:column}#salatalar h3{margin:0 0 6px}#salatalar b{color:var(--kor);font-size:20px}
+</style>
+<style>#salatalar p{flex:1;margin:6px 0}</style>
 </head>
 <body>
 <nav><span class="marka" style="color:var(--kagit)"><img src="logo.svg" alt="" width="48">Köz Ciğer</span>
@@ -55,7 +72,11 @@ header>*{animation:gel .9s ease both}header p{animation-delay:.25s}header .btn{a
 <p>Ciğeri her sabah elde ayıklıyor, küçük küçük doğrayıp şişe diziyor ve sipariş gelince meşe kömürünün üstüne koyuyoruz. Lavaşımız sıcak, yeşilliğimiz bol, sofradaki ezme o gün yapılmış olur.</p>
 <p>Dükkân büyüdü ama ocak başındaki sohbet aynı kaldı. Sabah kahvaltısında ciğer sevenleri de akşam ailece gelenleri de aynı özenle ağırlıyoruz.</p></div>
 <ul class="bilgi"><li><b>1998</b>Kuruluş yılı</li><li><b>Günlük</b>Taze kuzu ciğeri</li><li><b>Meşe</b>Kömür ateşi</li></ul></div></section>
-<section id="menu"><h2>Menü</h2><ul><li><img src="cigersis.jpg?v=2" alt="Ciğer şiş porsiyon (5 şiş)" loading="lazy" onerror="this.hidden=true"><h3>Ciğer şiş porsiyon (5 şiş)</h3><p>Kuzu ciğeri, kuyruk yağı, pul biber, kimyon. Yanında lavaş, sumaklı soğan ve közlenmiş biber.</p><b>380 ₺</b></li><li><img src="yureksis.jpg?v=2" alt="Yürek şiş porsiyon" loading="lazy" onerror="this.hidden=true"><h3>Yürek şiş porsiyon</h3><p>Kuzu yüreği, tuz, pul biber. Yanında lavaş ve yeşillik.</p><b>360 ₺</b></li><li><img src="durum.jpg" alt="Ciğer dürüm" loading="lazy" onerror="this.hidden=true"><h3>Ciğer dürüm</h3><p>Lavaş içinde ciğer, soğan, maydanoz, domates ve kimyon.</p><b>220 ₺</b></li><li><img src="ezme.jpg" alt="Acılı ezme" loading="lazy" onerror="this.hidden=true"><h3>Acılı ezme</h3><p>Domates, biber, soğan, sarımsak, maydanoz, nar ekşisi, zeytinyağı.</p><b>90 ₺</b></li><li><img src="kunefe.jpg" alt="Künefe" loading="lazy" onerror="this.hidden=true"><h3>Künefe</h3><p>Tel kadayıf, tuzsuz peynir, tereyağı, şerbet, Antep fıstığı.</p><b>190 ₺</b></li></ul></section>
+<section id="gunun"><h2>Günün menüsü</h2><p id="gunAdi"></p><p id="gunIcerik"></p><p><s id="gunEski"></s> <b id="gunFiyat"></b></p><p>Günün menüsünde puf lavaş ikramımız.</p></section>
+<section id="menu"><h2>Menü</h2><ul><li><img src="cigersis.jpg?v=2" alt="Ciğer şiş porsiyon (5 şiş)" loading="lazy" onerror="this.hidden=true"><h3>Ciğer şiş porsiyon (5 şiş)</h3><p>Kuzu ciğeri, kuyruk yağı, pul biber, kimyon. Yanında lavaş, sumaklı soğan ve közlenmiş biber.</p><b>380 ₺</b></li><li><img src="yureksis.jpg?v=2" alt="Yürek şiş porsiyon" loading="lazy" onerror="this.hidden=true"><h3>Yürek şiş porsiyon</h3><p>Kuzu yüreği, tuz, pul biber. Yanında lavaş ve yeşillik.</p><b>360 ₺</b></li><li><img src="durum.jpg" alt="Ciğer dürüm" loading="lazy" onerror="this.hidden=true"><h3>Ciğer dürüm</h3><p>Lavaş içinde ciğer, soğan, maydanoz, domates ve kimyon.</p><b>220 ₺</b></li><li><img src="kunefe.jpg" alt="Künefe" loading="lazy" onerror="this.hidden=true"><h3>Künefe</h3><p>Tel kadayıf, tuzsuz peynir, tereyağı, şerbet, Antep fıstığı.</p><b>190 ₺</b></li></ul></section>
+<section id="baslangic"><h2>Başlangıçlar</h2><ul><li><img src="icli-kofte.jpg" alt="İçli köfte (adet)" loading="lazy" onerror="this.hidden=true"><h3>İçli köfte (adet)</h3><b>70 ₺</b></li><li><img src="mercimek.jpg" alt="Mercimek çorbası" loading="lazy" onerror="this.hidden=true"><h3>Mercimek çorbası</h3><b>90 ₺</b></li><li><img src="ezogelin.jpg" alt="Ezogelin çorbası" loading="lazy" onerror="this.hidden=true"><h3>Ezogelin çorbası</h3><b>90 ₺</b></li><li><img src="puf-lavas.jpg" alt="Puf lavaş" loading="lazy" onerror="this.hidden=true"><h3>Puf lavaş</h3><b>30 ₺</b></li></ul></section>
+<section id="salatalar"><h2>Salatalar</h2><ul><li><img src="ezme.jpg" alt="Acılı ezme" loading="lazy" onerror="this.hidden=true"><h3>Acılı ezme</h3><p>Domates, biber, soğan, sarımsak, maydanoz, nar ekşisi, zeytinyağı.</p><b>90 ₺</b></li><li><img src="mevsim-salata.jpg" alt="Mevsim salata" loading="lazy" onerror="this.hidden=true"><h3>Mevsim salata</h3><b>100 ₺</b></li><li><img src="coban-salata.jpg" alt="Çoban salata" loading="lazy" onerror="this.hidden=true"><h3>Çoban salata</h3><b>110 ₺</b></li></ul></section>
+
 <section id="icecek"><h2>İçecekler</h2><ul class="icecek"><li><img src="acik-ayran.jpg" alt="Açık ayran" loading="lazy" onerror="this.hidden=true"><span>Açık ayran</span><b>50 ₺</b></li><li><img src="ayran.jpg" alt="Ayran" loading="lazy" onerror="this.hidden=true"><span>Ayran</span><b>60 ₺</b></li><li><img src="salgam.jpg" alt="Şalgam (acılı / acısız)" loading="lazy" onerror="this.hidden=true"><span>Şalgam (acılı / acısız)</span><b>60 ₺</b></li><li><img src="coca-cola.jpg" alt="Coca-Cola" loading="lazy" onerror="this.hidden=true"><span>Coca-Cola</span><b>70 ₺</b></li><li><img src="sprite.jpg" alt="Sprite" loading="lazy" onerror="this.hidden=true"><span>Sprite</span><b>60 ₺</b></li><li><img src="fuse-tea.jpg" alt="Fuse Tea" loading="lazy" onerror="this.hidden=true"><span>Fuse Tea</span><b>60 ₺</b></li><li><img src="limonata.jpg" alt="Limonata" loading="lazy" onerror="this.hidden=true"><span>Limonata</span><b>80 ₺</b></li><li><img src="maden-suyu.jpg" alt="Maden suyu" loading="lazy" onerror="this.hidden=true"><span>Maden suyu</span><b>40 ₺</b></li><li><img src="su.jpg" alt="Su" loading="lazy" onerror="this.hidden=true"><span>Su</span><b>20 ₺</b></li><li><img src="cay.jpg" alt="Çay (tatlı yanında ikram)" loading="lazy" onerror="this.hidden=true"><span>Çay (tatlı yanında ikram)</span><b>25 ₺</b></li></ul></section>
 <section id="yorumlar"><h2>Misafir yorumları</h2><p id="ortalama"></p><ul id="liste"></ul>
 <form id="yorumForm">
@@ -137,6 +158,40 @@ if ("IntersectionObserver" in window) {
   const g = new IntersectionObserver(list => list.forEach(x => { if (x.isIntersecting) { x.target.classList.remove("gizli"); g.unobserve(x.target); } }));
   document.querySelectorAll("section").forEach(b => { b.classList.add("gizli"); g.observe(b); });
 }
+</script>
+<p id="durum"></p>
+<a id="wp" target="_blank" rel="noopener">WhatsApp'tan yaz</a>
+<script>
+(() => {
+  const NUMARA = ""; // ör. 905xxxxxxxxx (başında + olmadan)
+  document.getElementById("wp").href = "https://wa.me/" + NUMARA + "?text=" + encodeURIComponent("Merhaba, rezervasyon yapmak istiyorum.");
+  // Pazar = 0
+  const menuler = [
+    ["2 ciğer dürüm + 2 açık ayran + künefe", 730, 650],
+    ["Ciğer dürüm + açık ayran + acılı ezme", 360, 320],
+    ["Ciğer şiş + şalgam", 440, 400],
+    ["Yürek şiş + ayran", 420, 380],
+    ["Ciğer dürüm + Coca-Cola + künefe", 480, 430],
+    ["Ciğer şiş + açık ayran + künefe", 620, 560],
+    ["Yürek şiş + şalgam + acılı ezme", 510, 460]
+  ];
+  const gunler = ["Pazar","Pazartesi","Salı","Çarşamba","Perşembe","Cuma","Cumartesi"];
+  function guncelle() {
+    const t = new Date(new Date().toLocaleString("en-US", {timeZone: "Europe/Istanbul"}));
+    const g = t.getDay(), [icerik, eski, yeni] = menuler[g];
+    const yaz = (id, m) => document.getElementById(id).textContent = m;
+    yaz("gunAdi", gunler[g] + " menüsü");
+    yaz("gunIcerik", icerik);
+    yaz("gunEski", eski + " ₺");
+    yaz("gunFiyat", yeni + " ₺");
+    const acik = t.getHours() >= 11 && t.getHours() < 23;
+    const d = document.getElementById("durum");
+    d.className = acik ? "acik" : "kapali";
+    d.textContent = acik ? "Şu an açığız" : "Şu an kapalıyız (11.00 - 23.00)";
+  }
+  guncelle();
+  setInterval(guncelle, 60000);
+})();
 </script>
 </body>
 </html>
