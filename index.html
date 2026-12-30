@@ -78,7 +78,7 @@ header>*{animation:gel .9s ease both}header p{animation-delay:.25s}header .btn{a
 <p>Ciğeri her sabah elde ayıklıyor, küçük küçük doğrayıp şişe diziyor ve sipariş gelince meşe kömürünün üstüne koyuyoruz. Lavaşımız sıcak, yeşilliğimiz bol, sofradaki ezme o gün yapılmış olur.</p>
 <p>Dükkân büyüdü ama ocak başındaki sohbet aynı kaldı. Sabah kahvaltısında ciğer sevenleri de akşam ailece gelenleri de aynı özenle ağırlıyoruz.</p></div>
 <ul class="bilgi"><li><b>1998</b>Kuruluş yılı</li><li><b>Günlük</b>Taze kuzu ciğeri</li><li><b>Meşe</b>Kömür ateşi</li></ul></div></section>
-<section id="gunun"><h2>Günün menüsü</h2><p id="gunAdi"></p><p id="gunIcerik"></p><p><s id="gunEski"></s> <b id="gunFiyat"></b></p><p>Günün menüsünde puff lavaş ikramımız.</p></section>
+<section id="gunun"><h2>Günün menüsü</h2><p id="gunAdi"></p><p id="gunIcerik"></p><p><s id="gunEski"></s> <b id="gunFiyat"></b></p><p>Günün menüsünde puff lavaş ve çay ikramımız.</p></section>
 <section id="menu"><h2>Menü</h2><ul><li><img src="cigersis.jpg?v=2" alt="Ciğer şiş porsiyon (5 şiş)" loading="lazy" onerror="this.hidden=true"><h3>Ciğer şiş porsiyon (5 şiş)</h3><p>Kuzu ciğeri, kuyruk yağı, pul biber, kimyon. Yanında lavaş, sumaklı soğan ve közlenmiş biber.</p><b>380 ₺</b></li><li><img src="yureksis.jpg?v=2" alt="Yürek şiş porsiyon" loading="lazy" onerror="this.hidden=true"><h3>Yürek şiş porsiyon</h3><p>Kuzu yüreği, tuz, pul biber. Yanında lavaş ve yeşillik.</p><b>360 ₺</b></li><li><img src="durum.jpg" alt="Ciğer dürüm" loading="lazy" onerror="this.hidden=true"><h3>Ciğer dürüm</h3><p>Lavaş içinde ciğer, soğan, maydanoz, domates ve kimyon.</p><b>220 ₺</b></li></ul></section>
 <section id="baslangic"><h2>Başlangıçlar</h2><ul><li><img src="icli-kofte.jpg" alt="İçli köfte (adet)" loading="lazy" onerror="this.hidden=true"><h3>İçli köfte (adet)</h3><b>70 ₺</b></li><li><img src="mercimek.jpg" alt="Mercimek çorbası" loading="lazy" onerror="this.hidden=true"><h3>Mercimek çorbası</h3><b>90 ₺</b></li><li><img src="ezogelin.jpg" alt="Ezogelin çorbası" loading="lazy" onerror="this.hidden=true"><h3>Ezogelin çorbası</h3><b>90 ₺</b></li><li><img src="puf-lavas.jpg" alt="Puff lavaş" loading="lazy" onerror="this.hidden=true"><h3>Puff lavaş</h3><b>30 ₺</b></li></ul></section>
 <section id="salatalar"><h2>Salatalar</h2><ul><li><img src="ezme.jpg" alt="Acılı ezme" loading="lazy" onerror="this.hidden=true"><h3>Acılı ezme</h3><p>Domates, biber, soğan, sarımsak, maydanoz, nar ekşisi, zeytinyağı.</p><b>90 ₺</b></li><li><img src="mevsim-salata.jpg" alt="Mevsim salata" loading="lazy" onerror="this.hidden=true"><h3>Mevsim salata</h3><b>100 ₺</b></li><li><img src="coban-salata.jpg" alt="Çoban salata" loading="lazy" onerror="this.hidden=true"><h3>Çoban salata</h3><b>110 ₺</b></li></ul></section>
@@ -174,13 +174,13 @@ if ("IntersectionObserver" in window) {
   document.getElementById("wp").href = "https://wa.me/" + NUMARA + "?text=" + encodeURIComponent("Merhaba, rezervasyon yapmak istiyorum.");
   // Pazar = 0
   const menuler = [
-    ["2 ciğer dürüm + 2 açık ayran + künefe", 730, 650],
-    ["Ciğer dürüm + açık ayran + acılı ezme", 360, 320],
-    ["Ciğer şiş + şalgam", 440, 400],
-    ["Yürek şiş + ayran", 420, 380],
-    ["Ciğer dürüm + Coca-Cola + künefe", 480, 430],
-    ["Ciğer şiş + açık ayran + künefe", 620, 560],
-    ["Yürek şiş + şalgam + acılı ezme", 510, 460]
+    ["2 ciğer dürüm + çoban salata + 2 açık ayran + katmer", 850, 760],
+    ["Ciğer dürüm + mevsim salata + açık ayran + fırın sütlaç", 490, 440],
+    ["Ciğer şiş + acılı ezme + şalgam + künefe", 720, 650],
+    ["Yürek şiş + çoban salata + ayran + fırın sütlaç", 650, 580],
+    ["Ciğer dürüm + acılı ezme + Coca-Cola + çıtır kabak tatlısı", 530, 470],
+    ["Ciğer şiş + çoban salata + açık ayran + katmer", 740, 660],
+    ["Yürek şiş + mevsim salata + şalgam + çıtır kabak tatlısı", 670, 600]
   ];
   const gunler = ["Pazar","Pazartesi","Salı","Çarşamba","Perşembe","Cuma","Cumartesi"];
   function guncelle() {
